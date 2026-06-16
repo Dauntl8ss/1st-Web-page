@@ -1,0 +1,27 @@
+img{
+    width: 50%;
+    border: 3px;
+    border-color: #00695c;
+    border-radius: 25%;
+    margin: 25% auto;
+    padding: 8px;
+    transition: 0.5s;
+    display: block;
+    }
+img:hover{
+    box-shadow:15px, 5px, rgba(0, 105, 92, 0.6);
+    transform: scale(1.05);
+    border-color: #ff7043;
+}
+h1{
+    text-align: center;
+    text-transform: capitalize;
+    
+}
+h2{
+    text-align: center;
+    text-shadow: #00695c;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+
+}
