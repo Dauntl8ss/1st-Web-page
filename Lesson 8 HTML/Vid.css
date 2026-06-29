@@ -1,0 +1,23 @@
+
+body{
+ background-color: #FFF2D0;
+ font-family: Arial;
+ text-align: center;
+}
+h1{
+ color: #E36A6A;
+}
+
+h2{
+ color: #E36A6A;
+}
+
+video{
+ border: 5px solid #FFB2B2;
+ padding: 5px;
+ border-radius: 10px;
+}
+
+hr{
+    border: 2px dotted #FFB2B2;
+}

@@ -1,0 +1,21 @@
+body {
+  background-color: #ffae00;
+}
+
+h1 {
+  color: #6f22a7;
+  text-align: center;
+}
+
+h2 {
+  color: #ff0707;
+}
+
+p {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+mark {
+  background-color: #caa822;
+}
