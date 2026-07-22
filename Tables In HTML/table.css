@@ -1,0 +1,23 @@
+table {
+            text-align: center;
+            background-color: lightgrey;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 10px solid blue;
+            padding: 40px;
+        }
+
+        th {
+            background-color: lightgreen;
+            color: white;
+        }
+
+        caption {
+            font-family: 'Courier New', Courier, monospace ;
+            font-weight: bold;
+            font-size: 30px;
+            margin-bottom: 50px;
+            color: DarkSlateBlue;
+        }
