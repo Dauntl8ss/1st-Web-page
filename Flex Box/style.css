@@ -1,0 +1,84 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    padding:30px;
+}
+
+h1{
+    text-align:center;
+    margin:30px 0;
+}
+
+/* ===========================
+   TASK 2
+=========================== */
+
+.master{
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    margin-bottom:40px;
+    padding:20px;
+    border:2px solid #333;
+    background:white;
+}
+
+.box{
+    width:120px;
+    height:120px;
+    color:white;
+    font-size:30px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+}
+
+.red{background:red;}
+.blue{background:royalblue;}
+.green{background:green;}
+.orange{background:orange;}
+.purple{background:purple;}
+
+.pink{background:deeppink;}
+.cyan{background:deepskyblue;}
+.yellow{
+    background:gold;
+    color:black;
+}
+
+/* ===========================
+   TASK 3
+=========================== */
+
+.image-section{
+    display:flex;
+    justify-content:space-evenly;
+    gap:50px;
+}
+
+.image-column{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-evenly;
+    align-items:center;
+    width:45%;
+    height:900px;
+    border:2px solid #333;
+    padding:20px;
+    background:white;
+}
+
+.image-column img{
+    width:250px;
+    height:160px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
