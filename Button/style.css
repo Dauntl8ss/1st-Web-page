@@ -1,0 +1,92 @@
+
+.btn {
+    background-color: aquamarine;
+    color: azure;
+    font-size: 15px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: aqua;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.youtube {
+    background-color: red;
+    color: white;
+}
+.youtube:hover {
+    background-color: darkred;
+}
+
+
+.google {
+    background-color: blue;
+    color: white;
+}
+.google:hover {
+    background-color: darkblue;
+}
+
+.wiki { background-color: #f5f5f5; color: #333; }
+.wiki:hover { background-color: #e0e0e0; }
+
+
+.khan { background-color: #14bf96; color: white; }
+.khan:hover { background-color: #0f9f7b; }
+
+
+.bbc { background-color: #ff9900; color: white; }
+.bbc:hover { background-color: #e68a00; }
+
+
+.scratch { background-color: #ffab1a; color: white; }
+.scratch:hover { background-color: #e69a17; }
+
+.classroom { background-color: #1a73e8; color: white; }
+.classroom:hover { background-color: #155ec0; }
+
+.canva { background-color: #00c4cc; color: white; }
+.canva:hover { background-color: #00a3aa; }
+
+
+.nzqa { background-color: #003b5c; color: white; }
+.nzqa:hover { background-color: #002f49; }
+
+.codeorg { background-color: black; color: white; }
+.codeorg:hover { background-color: #333; }
+
+
+.typing { background-color: #4a90e2; color: white; }
+.typing:hover { background-color: #3a78bf; }
+
+
+.natgeo { background-color: #ffd700; color: black; }
+.natgeo:hover { background-color: #e6c200; }
+
+/* Challenge buttons */
+.color-btn {
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#dialogBtn {
+    margin-top: 20px;
+    padding: 12px 20px;
+    font-size: 16px;
+}
